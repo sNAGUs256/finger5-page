@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>フィンガー5予想</title>
+<style>
+  :root {
+    --bg: #f6f5f2; --card: #ffffff; --ink: #1d1d1f; --sub: #6b6b70; --line: #e4e2dc;
+    --accent: #e8611a; --accent-soft: #fdeee4; --diff: #fff1a8; --warn-bg: #fff4e5; --warn: #9a4b00;
+    --bad-bg: #fdecec; --bad: #a12020; --good: #1d7a3a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141416; --card: #1f1f23; --ink: #f2f2f4; --sub: #a0a0a8; --line: #33333a;
+      --accent: #ff8a4c; --accent-soft: #3a2518; --diff: #5a4b00; --warn-bg: #3a2a10; --warn: #ffc27a;
+      --bad-bg: #3d1717; --bad: #ff9a9a; --good: #7fd69a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+         font-size: 15px; line-height: 1.5; }
+  main { max-width: 560px; margin: 0 auto; padding: 16px 14px 48px; }
+  header h1 { font-size: 20px; margin: 4px 0 2px; }
+  header .meta { color: var(--sub); font-size: 13px; }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+            padding: 14px; margin-top: 14px; }
+  h2 { font-size: 15px; margin: 0 0 10px; color: var(--sub); font-weight: 600; }
+  .banner { border-radius: 12px; padding: 10px 12px; margin-top: 12px; font-size: 14px; }
+  .banner.warn { background: var(--warn-bg); color: var(--warn); }
+  .banner.bad { background: var(--bad-bg); color: var(--bad); font-weight: 600; }
+  .prob { font-size: 32px; font-weight: 700; color: var(--accent); letter-spacing: -0.5px; }
+  .prob small { font-size: 13px; color: var(--sub); font-weight: 400; margin-left: 6px; }
+  ol.order { list-style: none; margin: 8px 0 0; padding: 0; }
+  ol.order li { display: flex; gap: 10px; align-items: baseline; padding: 8px 6px;
+                border-top: 1px solid var(--line); border-radius: 6px; }
+  ol.order li:first-child { border-top: none; }
+  ol.order .n { flex: 0 0 26px; font-weight: 700; color: var(--accent); text-align: right; }
+  ol.order .t { font-weight: 600; }
+  ol.order .a { color: var(--sub); font-size: 13px; }
+  ol.order li.diff { background: var(--diff); }
+  .alt { border-top: 1px solid var(--line); padding-top: 10px; margin-top: 10px; }
+  .alt:first-of-type { border-top: none; margin-top: 0; padding-top: 0; }
+  .alt .head { display: flex; justify-content: space-between; color: var(--sub); font-size: 13px; }
+  .alt .head b { color: var(--ink); font-size: 16px; }
+  .alt ol.order li { padding: 4px 6px; font-size: 14px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; align-items: center; }
+  a.entry { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; font-weight: 700;
+            border-radius: 999px; padding: 10px 18px; font-size: 15px; }
+  @media (prefers-color-scheme: dark) { a.entry { color: #1a0d05; } }
+  button.copy { border: 1px solid var(--accent); background: var(--accent-soft);
+                color: var(--accent); border-radius: 999px; padding: 6px 14px; font-size: 13px; }
+  .scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 0 -14px; padding: 0 14px; }
+  table { border-collapse: collapse; font-size: 13px; white-space: nowrap; }
+  th, td { padding: 6px 8px; border-bottom: 1px solid var(--line); text-align: right; }
+  th { color: var(--sub); font-weight: 600; position: sticky; top: 0; background: var(--card); }
+  td.song, th.song { text-align: left; position: sticky; left: 0; background: var(--card); max-width: 170px;
+                     overflow: hidden; text-overflow: ellipsis; }
+  td.song .a { display: block; color: var(--sub); font-size: 12px; }
+  .bar { display: inline-block; height: 6px; border-radius: 3px; background: var(--accent); vertical-align: middle;
+         margin-left: 4px; opacity: .7; }
+  .stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+  .stat { background: var(--bg); border-radius: 10px; padding: 8px 10px; }
+  .stat .v { font-size: 20px; font-weight: 700; }
+  .stat .l { font-size: 12px; color: var(--sub); }
+  .ok { color: var(--good); } .ng { color: var(--bad); }
+  .small { font-size: 12px; color: var(--sub); }
+  dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 0; font-size: 13px; }
+  dt { color: var(--sub); } dd { margin: 0; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1 id="title">フィンガー5予想</h1>
+    <div class="meta" id="meta">読み込み中…</div>
+  </header>
+  <div id="banners"></div>
+
+  <section id="honmei-sec">
+    <h2>今週の本命</h2>
+    <div class="prob" id="honmei-prob">–</div>
+    <ol class="order" id="honmei"></ol>
+    <div class="actions">
+      <a class="entry" id="entry" href="https://zip-fm.co.jp/entries?t=regular" target="_blank" rel="noopener noreferrer">番組サイトで応募する ↗</a>
+      <button class="copy" id="copy" type="button">本命の並びをコピー</button>
+    </div>
+    <p class="small" id="entry-note">締切は日曜の50位発表前（14時ごろ）まで。複数投票は無効です。</p>
+  </section>
+
+  <section>
+    <h2>対抗の並び（本命と違う順位を黄色で表示）</h2>
+    <div id="taikou"></div>
+  </section>
+
+  <section>
+    <h2>候補15曲</h2>
+    <div class="scroll"><table id="songs"></table></div>
+    <p class="small">回数＝集計期間内のオンエア回数。1位・5位以内は1万回のシミュレーションでの確率。</p>
+  </section>
+
+  <section>
+    <h2>答え合わせ</h2>
+    <div id="results"><p class="small">まだ答え合わせした週はありません。</p></div>
+  </section>
+
+  <section>
+    <h2>更新時刻</h2>
+    <dl id="updated"></dl>
+  </section>
+</main>
+<script>
+const pct = (p, d = 1) => (p * 100).toFixed(p < 0.01 && p > 0 ? 2 : d) + "%";
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const key = s => s.title + "\u0000" + s.artist;
+const fmt = iso => iso ? iso.replace("T", " ").slice(0, 16) : "–";
+
+async function load(name) {
+  try {
+    const r = await fetch(`data/${name}.json?t=${Date.now()}`);
+    return r.ok ? r.json() : null;
+  } catch (e) { return null; }
+}
+
+function orderList(order, base) {
+  return order.map((s, i) => {
+    const diff = base && key(base[i]) !== key(s) ? " class=\"diff\"" : "";
+    return `<li${diff}><span class="n">${i + 1}</span><span><span class="t">${esc(s.title)}</span>
+            <span class="a"> ${esc(s.artist)}</span></span></li>`;
+  }).join("");
+}
+
+function banner(text, cls) {
+  document.getElementById("banners").insertAdjacentHTML("beforeend", `<div class="banner ${cls}">${esc(text)}</div>`);
+}
+
+(async () => {
+  const [pred, res, status] = await Promise.all([load("predictions"), load("results"), load("status")]);
+  if (!pred) {
+    document.getElementById("meta").textContent = "予想データがありません";
+    banner("予想がまだ作られていません。", "bad");
+    return;
+  }
+  // ---- 古さのチェック：放送日を過ぎた予想や、作ってから時間がたった予想は目立たせる ----
+  const now = new Date();
+  const today = new Date(now.getTime() + (9 * 60 + now.getTimezoneOffset()) * 60000).toISOString().slice(0, 10);
+  const ageH = (now - new Date(pred.generated_at)) / 3600000;
+  if (pred.target_date < today) banner(`これは ${pred.target_date} の予想です（もう放送済み）。今週の予想はまだ作られていません。`, "bad");
+  else if (ageH > 7 * 24) banner(`予想を作ってから ${Math.floor(ageH / 24)} 日たっています。データの取得が止まっていないか確認してください。`, "bad");
+  (pred.warnings || []).forEach(w => banner(w, !pred.official && pred.candidates_expected && w.startsWith("候補未取得") ? "bad" : "warn"));
+  if (status) {
+    for (const [task, s] of Object.entries(status)) {
+      // 候補は水曜に出るので、それより前の「候補未取得」は異常ではない
+      if (task === "candidates" && !pred.candidates_expected) continue;
+      if (s.ok === false) banner(`取得エラー（${task}）${fmt(s.last_run)}: ${s.message}`, "bad");
+    }
+  }
+
+  document.getElementById("title").textContent = `フィンガー5予想 ${pred.target_date.replaceAll("-", "/")}`;
+  document.getElementById("meta").textContent = `更新 ${fmt(pred.generated_at)}・モデル ${pred.model}・候補 ${pred.candidates_source}`;
+
+  // ---- 本命 ----
+  const h = pred.honmei;
+  document.getElementById("honmei-prob").innerHTML = `${pct(h.prob)}<small>この並びの的中確率</small>`;
+  document.getElementById("honmei").innerHTML = orderList(h.order);
+  document.getElementById("copy").onclick = async () => {
+    // 番組サイトのプルダウンと同じ「曲名 - アーティスト」の形で
+    const text = h.order.map((s, i) => `${i + 1}位 ${s.title} - ${s.artist}`).join("\n");
+    try { await navigator.clipboard.writeText(text); document.getElementById("copy").textContent = "コピーしました"; }
+    catch (e) { prompt("コピーしてください", text); }
+  };
+
+  // ---- 応募ボタン：今週のフォームが分かればそこへ、分からなければ応募フォームの一覧へ ----
+  const entry = document.getElementById("entry");
+  if (pred.entry_url) {
+    entry.href = pred.entry_url;
+  } else {
+    entry.href = pred.entry_list_url || "https://zip-fm.co.jp/entries?t=regular";
+    entry.textContent = "番組サイトの応募一覧へ ↗";
+    document.getElementById("entry-note").textContent =
+      "一覧の PROTO ZIP HOT100 にある「TOP5予想はこちら」から応募します。締切は日曜の50位発表前（14時ごろ）まで。";
+  }
+
+  // ---- 対抗 ----
+  document.getElementById("taikou").innerHTML = (pred.taikou || []).map((p, i) => `
+    <div class="alt"><div class="head"><span>対抗${i + 1}</span><b>${pct(p.prob)}</b></div>
+    <ol class="order">${orderList(p.order, h.order)}</ol></div>`).join("") || '<p class="small">なし</p>';
+
+  // ---- 15曲の一覧 ----
+  const maxTop5 = Math.max(...pred.songs.map(s => s.p_top5), 0.0001);
+  const rows = pred.songs.map(s => `<tr>
+      <td class="song">${esc(s.title)}<span class="a">${esc(s.artist)}</span></td>
+      <td>${pct(s.p_rank[0])}</td>
+      <td>${pct(s.p_top5)}<span class="bar" style="width:${Math.round(30 * s.p_top5 / maxTop5)}px"></span></td>
+      <td>${s.plays}</td><td>${s.last_week ?? "–"}</td><td>${s.two_weeks ?? "–"}</td><td>${s.score.toFixed(2)}</td></tr>`).join("");
+  document.getElementById("songs").innerHTML =
+    `<tr><th class="song">曲</th><th>1位</th><th>5位以内</th><th>回数</th><th>先週</th><th>先々週</th><th>スコア</th></tr>${rows}`;
+
+  // ---- 答え合わせ ----
+  if (res && res.summary && res.summary.weeks > 0) {
+    const s = res.summary, last = res.history[0];
+    document.getElementById("results").innerHTML = `
+      <p><b>${esc(last.target_date)}</b>：上位5曲 <b>${last.overlap}/5</b> 一致・順位完全一致
+         <b class="${last.exact === "1" ? "ok" : "ng"}">${last.exact === "1" ? "○" : "×"}</b></p>
+      <dl><dt>予想</dt><dd>${esc(last.predicted)}</dd><dt>結果</dt><dd>${esc(last.actual)}</dd></dl>
+      <div class="stats" style="margin-top:12px">
+        <div class="stat"><div class="v">${s.exact_count} / ${s.weeks}</div><div class="l">順位完全一致（週）</div></div>
+        <div class="stat"><div class="v">${s.overlap_mean.toFixed(2)}</div><div class="l">上位5曲の平均一致数</div></div>
+        <div class="stat"><div class="v">${pct(s.first_rate, 0)}</div><div class="l">1位的中率</div></div>
+        <div class="stat"><div class="v">${s.exact_count} / ${s.expected_hits.toFixed(2)}</div><div class="l">本命の的中 実際 / 確率どおりなら</div></div>
+      </div>`;
+  }
+
+  // ---- 更新時刻 ----
+  const st = status || {};
+  const line = (label, t) => `<dt>${label}</dt><dd>${fmt(t?.last_success)}${t && t.ok === false ? ' <span class="ng">（最後の実行は失敗）</span>' : ""}</dd>`;
+  document.getElementById("updated").innerHTML = `
+    <dt>予想</dt><dd>${fmt(pred.generated_at)}</dd>
+    <dt>オンエア履歴</dt><dd>${esc(pred.data_until ?? "–")} まで</dd>
+    ${line("候補15曲", st.candidates)}${line("ランキング", st.ranking)}
+    <dt>モデル</dt><dd>${esc(pred.model)}（${fmt(pred.model_updated_at)} 学習）</dd>
+    <dt>集計期間</dt><dd>${esc(pred.window_label)}</dd>`;
+})();
+</script>
+</body>
+</html>

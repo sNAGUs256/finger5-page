@@ -1,0 +1,359 @@
+{
+ "target_date": "2026-12-13",
+ "generated_at": "2026-12-13T03:55+09:00",
+ "data_until": "2026-12-12",
+ "candidates_source": "番組サイト",
+ "entry_url": "https://zip-fm.co.jp/entries/b0898b26-1152-4720-9ce1-635e83504946",
+ "entry_list_url": "https://zip-fm.co.jp/entries?t=regular",
+ "model": "v0",
+ "model_updated_at": "2026-12-06T19:29+09:00",
+ "window_label": "20日前(月)〜7日前(日) 14日間",
+ "sigma": 0.619089154863236,
+ "honmei": {
+  "order": [
+   {
+    "title": "INTENTIONS",
+    "artist": "宇多田ヒカル"
+   },
+   {
+    "title": "SOMEONE TO HOLD",
+    "artist": "JENNIE"
+   },
+   {
+    "title": "オレンジジュース",
+    "artist": "あいみょん"
+   },
+   {
+    "title": "EVERYBODY'S LEAVING",
+    "artist": "DECEMBER 10"
+   },
+   {
+    "title": "GO EASY",
+    "artist": "DUA LIPA"
+   }
+  ],
+  "prob": 0.0007
+ },
+ "taikou": [
+  {
+   "order": [
+    {
+     "title": "INTENTIONS",
+     "artist": "宇多田ヒカル"
+    },
+    {
+     "title": "オレンジジュース",
+     "artist": "あいみょん"
+    },
+    {
+     "title": "TAKE ME HOME (4 CHRISTMAS)",
+     "artist": "OLIVIA RODRIGO"
+    },
+    {
+     "title": "GO EASY",
+     "artist": "DUA LIPA"
+    },
+    {
+     "title": "踏跡",
+     "artist": "スーパー登山部"
+    }
+   ],
+   "prob": 0.0007
+  },
+  {
+   "order": [
+    {
+     "title": "INTENTIONS",
+     "artist": "宇多田ヒカル"
+    },
+    {
+     "title": "オレンジジュース",
+     "artist": "あいみょん"
+    },
+    {
+     "title": "TAKE ME HOME (4 CHRISTMAS)",
+     "artist": "OLIVIA RODRIGO"
+    },
+    {
+     "title": "踏跡",
+     "artist": "スーパー登山部"
+    },
+    {
+     "title": "NO PASA NADA",
+     "artist": "RHYMESTER, SOIL&“PIMP”SESSIONS"
+    }
+   ],
+   "prob": 0.0006
+  },
+  {
+   "order": [
+    {
+     "title": "INTENTIONS",
+     "artist": "宇多田ヒカル"
+    },
+    {
+     "title": "GO EASY",
+     "artist": "DUA LIPA"
+    },
+    {
+     "title": "オレンジジュース",
+     "artist": "あいみょん"
+    },
+    {
+     "title": "NO PUNCTUATION",
+     "artist": "BEABADOOBEE"
+    },
+    {
+     "title": "BABYDOLL",
+     "artist": "JAMIE MILLER"
+    }
+   ],
+   "prob": 0.0005
+  }
+ ],
+ "songs": [
+  {
+   "title": "INTENTIONS",
+   "artist": "宇多田ヒカル",
+   "score": 3.5651,
+   "p_rank": [
+    0.3581,
+    0.1797,
+    0.1183,
+    0.0888,
+    0.0641
+   ],
+   "p_top5": 0.809,
+   "plays": 34.0,
+   "last_week": 3,
+   "two_weeks": null
+  },
+  {
+   "title": "オレンジジュース",
+   "artist": "あいみょん",
+   "score": 3.1008,
+   "p_rank": [
+    0.1197,
+    0.1234,
+    0.1123,
+    0.1031,
+    0.0892
+   ],
+   "p_top5": 0.5477,
+   "plays": 21.0,
+   "last_week": 2,
+   "two_weeks": 35
+  },
+  {
+   "title": "TAKE ME HOME (4 CHRISTMAS)",
+   "artist": "OLIVIA RODRIGO",
+   "score": 3.0056,
+   "p_rank": [
+    0.0935,
+    0.1033,
+    0.1061,
+    0.101,
+    0.0843
+   ],
+   "p_top5": 0.4882,
+   "plays": 19.0,
+   "last_week": 1,
+   "two_weeks": 9
+  },
+  {
+   "title": "GO EASY",
+   "artist": "DUA LIPA",
+   "score": 3.0048,
+   "p_rank": [
+    0.0979,
+    0.1096,
+    0.1,
+    0.0906,
+    0.0929
+   ],
+   "p_top5": 0.491,
+   "plays": 19.0,
+   "last_week": 9,
+   "two_weeks": null
+  },
+  {
+   "title": "踏跡",
+   "artist": "スーパー登山部",
+   "score": 2.9444,
+   "p_rank": [
+    0.0822,
+    0.1007,
+    0.0928,
+    0.0883,
+    0.0861
+   ],
+   "p_top5": 0.4501,
+   "plays": 18.0,
+   "last_week": null,
+   "two_weeks": null
+  },
+  {
+   "title": "EVERYBODY'S LEAVING",
+   "artist": "DECEMBER 10",
+   "score": 2.7171,
+   "p_rank": [
+    0.0407,
+    0.0527,
+    0.0626,
+    0.0732,
+    0.0766
+   ],
+   "p_top5": 0.3058,
+   "plays": 14.0,
+   "last_week": 10,
+   "two_weeks": 65
+  },
+  {
+   "title": "NO PASA NADA",
+   "artist": "RHYMESTER, SOIL&“PIMP”SESSIONS",
+   "score": 2.7158,
+   "p_rank": [
+    0.0392,
+    0.0552,
+    0.0675,
+    0.0635,
+    0.0684
+   ],
+   "p_top5": 0.2938,
+   "plays": 14.0,
+   "last_week": 23,
+   "two_weeks": null
+  },
+  {
+   "title": "NO PUNCTUATION",
+   "artist": "BEABADOOBEE",
+   "score": 2.7151,
+   "p_rank": [
+    0.04,
+    0.0597,
+    0.0655,
+    0.0678,
+    0.0746
+   ],
+   "p_top5": 0.3076,
+   "plays": 14.0,
+   "last_week": 30,
+   "two_weeks": null
+  },
+  {
+   "title": "SOMEONE TO HOLD",
+   "artist": "JENNIE",
+   "score": 2.6484,
+   "p_rank": [
+    0.0302,
+    0.0486,
+    0.059,
+    0.0644,
+    0.0703
+   ],
+   "p_top5": 0.2725,
+   "plays": 13.0,
+   "last_week": 7,
+   "two_weeks": 7
+  },
+  {
+   "title": "BABYDOLL",
+   "artist": "JAMIE MILLER",
+   "score": 2.648,
+   "p_rank": [
+    0.0311,
+    0.0515,
+    0.0587,
+    0.0674,
+    0.0666
+   ],
+   "p_top5": 0.2753,
+   "plays": 13.0,
+   "last_week": 11,
+   "two_weeks": 10
+  },
+  {
+   "title": "MAGIC",
+   "artist": "HAILEE STEINFELD",
+   "score": 2.4873,
+   "p_rank": [
+    0.0185,
+    0.0309,
+    0.0406,
+    0.0493,
+    0.0562
+   ],
+   "p_top5": 0.1955,
+   "plays": 11.0,
+   "last_week": 77,
+   "two_weeks": 81
+  },
+  {
+   "title": "ACES",
+   "artist": "FALL OUT BOY",
+   "score": 2.4075,
+   "p_rank": [
+    0.0128,
+    0.0262,
+    0.0333,
+    0.0385,
+    0.0472
+   ],
+   "p_top5": 0.158,
+   "plays": 10.0,
+   "last_week": 4,
+   "two_weeks": 3
+  },
+  {
+   "title": "YUME",
+   "artist": "ALAN WALKER & RAUL",
+   "score": 2.4057,
+   "p_rank": [
+    0.0156,
+    0.0239,
+    0.0334,
+    0.0399,
+    0.0487
+   ],
+   "p_top5": 0.1615,
+   "plays": 10.0,
+   "last_week": 22,
+   "two_weeks": null
+  },
+  {
+   "title": "本と彗星",
+   "artist": "MRS. GREEN APPLE",
+   "score": 2.3105,
+   "p_rank": [
+    0.011,
+    0.0179,
+    0.0229,
+    0.0333,
+    0.0362
+   ],
+   "p_top5": 0.1213,
+   "plays": 9.0,
+   "last_week": 21,
+   "two_weeks": null
+  },
+  {
+   "title": "エバーグリーン",
+   "artist": "OFFICIAL髭男DISM",
+   "score": 2.3026,
+   "p_rank": [
+    0.0095,
+    0.0167,
+    0.027,
+    0.0309,
+    0.0386
+   ],
+   "p_top5": 0.1227,
+   "plays": 9.0,
+   "last_week": null,
+   "two_weeks": null
+  }
+ ],
+ "warnings": [],
+ "official": true,
+ "candidates_expected": true
+}
