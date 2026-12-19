@@ -1,0 +1,363 @@
+{
+ "target_date": "2026-12-20",
+ "generated_at": "2026-12-20T06:41+09:00",
+ "data_until": "2026-12-19",
+ "candidates_source": "番組サイト",
+ "entry_url": "https://zip-fm.co.jp/entries/e70b9bc1-d2b1-4f6f-a147-7ebc6d683025",
+ "entry_list_url": "https://zip-fm.co.jp/entries?t=regular",
+ "model": "year",
+ "model_updated_at": null,
+ "window_label": "1月〜11月（2026-01-01〜2026-11-30）の1日あたりオンエア回数・11か月分",
+ "sigma": 1.953090828635419,
+ "honmei": {
+  "order": [
+   {
+    "title": "I JUST MIGHT",
+    "artist": "BRUNO MARS"
+   },
+   {
+    "title": "RUNWAY",
+    "artist": "LADY GAGA, DOECHII"
+   },
+   {
+    "title": "I KNEW IT, I KNEW YOU",
+    "artist": "TAYLOR SWIFT"
+   },
+   {
+    "title": "BRING YOUR LOVE",
+    "artist": "MADONNA & SABRINA CARPENTER"
+   },
+   {
+    "title": "道草",
+    "artist": "スーパー登山部"
+   }
+  ],
+  "prob": 7e-06
+ },
+ "comment": "1年分のオンエア回数を数えて予想しました！年間1位はI JUST MIGHTで！",
+ "taikou": [
+  {
+   "order": [
+    {
+     "title": "I JUST MIGHT",
+     "artist": "BRUNO MARS"
+    },
+    {
+     "title": "RUNWAY",
+     "artist": "LADY GAGA, DOECHII"
+    },
+    {
+     "title": "I KNEW IT, I KNEW YOU",
+     "artist": "TAYLOR SWIFT"
+    },
+    {
+     "title": "BRING YOUR LOVE",
+     "artist": "MADONNA & SABRINA CARPENTER"
+    },
+    {
+     "title": "BRAND NEW",
+     "artist": "MRS. GREEN APPLE"
+    }
+   ],
+   "prob": 2e-05
+  },
+  {
+   "order": [
+    {
+     "title": "DROP DEAD",
+     "artist": "OLIVIA RODRIGO"
+    },
+    {
+     "title": "RUNWAY",
+     "artist": "LADY GAGA, DOECHII"
+    },
+    {
+     "title": "I KNEW IT, I KNEW YOU",
+     "artist": "TAYLOR SWIFT"
+    },
+    {
+     "title": "BRING YOUR LOVE",
+     "artist": "MADONNA & SABRINA CARPENTER"
+    },
+    {
+     "title": "道草",
+     "artist": "スーパー登山部"
+    }
+   ],
+   "prob": 1.6e-05
+  },
+  {
+   "order": [
+    {
+     "title": "I JUST MIGHT",
+     "artist": "BRUNO MARS"
+    },
+    {
+     "title": "BRAND NEW",
+     "artist": "MRS. GREEN APPLE"
+    },
+    {
+     "title": "I KNEW IT, I KNEW YOU",
+     "artist": "TAYLOR SWIFT"
+    },
+    {
+     "title": "BRING YOUR LOVE",
+     "artist": "MADONNA & SABRINA CARPENTER"
+    },
+    {
+     "title": "道草",
+     "artist": "スーパー登山部"
+    }
+   ],
+   "prob": 1.5e-05
+  }
+ ],
+ "songs": [
+  {
+   "title": "I JUST MIGHT",
+   "artist": "BRUNO MARS",
+   "score": -0.5075,
+   "p_rank": [
+    0.1066,
+    0.0933,
+    0.0856,
+    0.0803,
+    0.0754
+   ],
+   "p_top5": 0.4412,
+   "plays": 3.9,
+   "last_week": null,
+   "two_weeks": null
+  },
+  {
+   "title": "RUNWAY",
+   "artist": "LADY GAGA, DOECHII",
+   "score": -0.7387,
+   "p_rank": [
+    0.0871,
+    0.0821,
+    0.0776,
+    0.0749,
+    0.0725
+   ],
+   "p_top5": 0.3942,
+   "plays": 3.0,
+   "last_week": null,
+   "two_weeks": null
+  },
+  {
+   "title": "I KNEW IT, I KNEW YOU",
+   "artist": "TAYLOR SWIFT",
+   "score": -0.7396,
+   "p_rank": [
+    0.0871,
+    0.0809,
+    0.078,
+    0.0746,
+    0.0728
+   ],
+   "p_top5": 0.3934,
+   "plays": 3.0,
+   "last_week": null,
+   "two_weeks": null
+  },
+  {
+   "title": "BRING YOUR LOVE",
+   "artist": "MADONNA & SABRINA CARPENTER",
+   "score": -0.7423,
+   "p_rank": [
+    0.0865,
+    0.0811,
+    0.0776,
+    0.0757,
+    0.073
+   ],
+   "p_top5": 0.3938,
+   "plays": 3.0,
+   "last_week": null,
+   "two_weeks": null
+  },
+  {
+   "title": "道草",
+   "artist": "スーパー登山部",
+   "score": -0.8014,
+   "p_rank": [
+    0.0822,
+    0.0779,
+    0.076,
+    0.0738,
+    0.0716
+   ],
+   "p_top5": 0.3816,
+   "plays": 2.8,
+   "last_week": null,
+   "two_weeks": null
+  },
+  {
+   "title": "パッパパラダイス",
+   "artist": "宇多田ヒカル",
+   "score": -0.8969,
+   "p_rank": [
+    0.075,
+    0.0741,
+    0.0726,
+    0.0711,
+    0.0706
+   ],
+   "p_top5": 0.3634,
+   "plays": 2.5,
+   "last_week": null,
+   "two_weeks": null
+  },
+  {
+   "title": "DROP DEAD",
+   "artist": "OLIVIA RODRIGO",
+   "score": -0.9448,
+   "p_rank": [
+    0.0714,
+    0.0718,
+    0.071,
+    0.0701,
+    0.0693
+   ],
+   "p_top5": 0.3536,
+   "plays": 2.4,
+   "last_week": null,
+   "two_weeks": null
+  },
+  {
+   "title": "BRAND NEW",
+   "artist": "MRS. GREEN APPLE",
+   "score": -0.9528,
+   "p_rank": [
+    0.0709,
+    0.0713,
+    0.0703,
+    0.0698,
+    0.0697
+   ],
+   "p_top5": 0.352,
+   "plays": 2.3,
+   "last_week": null,
+   "two_weeks": null
+  },
+  {
+   "title": "SWIM",
+   "artist": "BTS",
+   "score": -1.0544,
+   "p_rank": [
+    0.0648,
+    0.0657,
+    0.0671,
+    0.0673,
+    0.0674
+   ],
+   "p_top5": 0.3323,
+   "plays": 2.1,
+   "last_week": null,
+   "two_weeks": null
+  },
+  {
+   "title": "PATIENT ZERO",
+   "artist": "TAYLOR SWIFT",
+   "score": -1.317,
+   "p_rank": [
+    0.0499,
+    0.0548,
+    0.058,
+    0.0604,
+    0.0625
+   ],
+   "p_top5": 0.2855,
+   "plays": 1.5,
+   "last_week": null,
+   "two_weeks": null
+  },
+  {
+   "title": "HOME",
+   "artist": "CHARLIE PUTH FEAT.HIKARU UTADA",
+   "score": -1.358,
+   "p_rank": [
+    0.0483,
+    0.053,
+    0.0567,
+    0.059,
+    0.0613
+   ],
+   "p_top5": 0.2782,
+   "plays": 1.5,
+   "last_week": null,
+   "two_weeks": null
+  },
+  {
+   "title": "咲き誇れ",
+   "artist": "YOASOBI",
+   "score": -1.4112,
+   "p_rank": [
+    0.0452,
+    0.051,
+    0.0546,
+    0.0577,
+    0.0603
+   ],
+   "p_top5": 0.2688,
+   "plays": 1.4,
+   "last_week": null,
+   "two_weeks": null
+  },
+  {
+   "title": "共犯",
+   "artist": "MRS. GREEN APPLE",
+   "score": -1.4119,
+   "p_rank": [
+    0.0455,
+    0.051,
+    0.0545,
+    0.0576,
+    0.0598
+   ],
+   "p_top5": 0.2684,
+   "plays": 1.4,
+   "last_week": null,
+   "two_weeks": null
+  },
+  {
+   "title": "好き",
+   "artist": "星野源",
+   "score": -1.5369,
+   "p_rank": [
+    0.0401,
+    0.0461,
+    0.0506,
+    0.0541,
+    0.0574
+   ],
+   "p_top5": 0.2482,
+   "plays": 1.2,
+   "last_week": null,
+   "two_weeks": null
+  },
+  {
+   "title": "GO",
+   "artist": "BLACKPINK",
+   "score": -1.5511,
+   "p_rank": [
+    0.0395,
+    0.0459,
+    0.0499,
+    0.0536,
+    0.0564
+   ],
+   "p_top5": 0.2453,
+   "plays": 1.1,
+   "last_week": null,
+   "two_weeks": null
+  }
+ ],
+ "warnings": [
+  "今週は年間チャートTOP5の予想回です。1年分のオンエア回数（1週間あたりに換算）で順位を予想しています。1年分の記録は数日おきに取ったものでブレが大きいため、並びの確率はとても低く出ます。去年の年間チャートで同じ方法を試すと、上位5曲のうち 4 曲が入っていました（順位の完全一致はなし）。"
+ ],
+ "official": true,
+ "year_chart": true,
+ "candidates_expected": true
+}

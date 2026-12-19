@@ -1,0 +1,25 @@
+{
+ "summary": {
+  "weeks": 1,
+  "exact_count": 0,
+  "overlap_mean": 2.0,
+  "first_rate": 0.0,
+  "any_pattern_hits": 0,
+  "expected_hits": 0.0007
+ },
+ "history": [
+  {
+   "target_date": "2026-12-13",
+   "model": "v0",
+   "official": "True",
+   "honmei_prob": "0.0007",
+   "exact": "0",
+   "overlap": "2",
+   "first": "0",
+   "any_pattern_hit": "0",
+   "predicted": "INTENTIONS → SOMEONE TO HOLD → オレンジジュース → EVERYBODY'S LEAVING → GO EASY",
+   "actual": "TAKE ME HOME (4 CHRISTMAS) → 踏跡 → INTENTIONS → オレンジジュース → NO PASA NADA"
+  }
+ ],
+ "updated_at": "2026-12-18T10:42+09:00"
+}
