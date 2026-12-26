@@ -1,0 +1,39 @@
+{
+ "summary": {
+  "weeks": 2,
+  "exact_count": 0,
+  "overlap_mean": 3.0,
+  "first_rate": 0.5,
+  "any_pattern_hits": 0,
+  "expected_hits": 0.0007
+ },
+ "history": [
+  {
+   "target_date": "2026-12-20",
+   "model": "year",
+   "official": "True",
+   "honmei_prob": "0.0",
+   "exact": "0",
+   "overlap": "4",
+   "first": "1",
+   "any_pattern_hit": "0",
+   "predicted": "I JUST MIGHT → RUNWAY → I KNEW IT, I KNEW YOU → BRING YOUR LOVE → 道草",
+   "actual": "I JUST MIGHT → I KNEW IT, I KNEW YOU → RUNWAY → BRAND NEW → 道草",
+   "note": "推定"
+  },
+  {
+   "target_date": "2026-12-13",
+   "model": "v0",
+   "official": "True",
+   "honmei_prob": "0.0007",
+   "exact": "0",
+   "overlap": "2",
+   "first": "0",
+   "any_pattern_hit": "0",
+   "predicted": "INTENTIONS → SOMEONE TO HOLD → オレンジジュース → EVERYBODY'S LEAVING → GO EASY",
+   "actual": "TAKE ME HOME (4 CHRISTMAS) → 踏跡 → INTENTIONS → オレンジジュース → NO PASA NADA",
+   "note": ""
+  }
+ ],
+ "updated_at": "2026-12-22T01:37+09:00"
+}

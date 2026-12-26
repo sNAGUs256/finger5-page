@@ -1,0 +1,361 @@
+{
+ "target_date": "2026-12-27",
+ "generated_at": "2026-12-27T02:50+09:00",
+ "data_until": "2026-12-26",
+ "candidates_source": "番組サイト",
+ "entry_url": "https://zip-fm.co.jp/entries/3fea2eea-3543-45a0-9908-860e69484d3e",
+ "entry_list_url": "https://zip-fm.co.jp/entries?t=regular",
+ "model": "v0",
+ "model_updated_at": "2026-12-06T19:29+09:00",
+ "window_label": "20日前(月)〜7日前(日) 14日間",
+ "sigma": 0.619089154863236,
+ "honmei": {
+  "order": [
+   {
+    "title": "TAKE ME HOME (4 CHRISTMAS)",
+    "artist": "OLIVIA RODRIGO"
+   },
+   {
+    "title": "THE END OF THE WORLD",
+    "artist": "SIENNA SPIRO"
+   },
+   {
+    "title": "CHRISTMAS CAME EARLY",
+    "artist": "LISA"
+   },
+   {
+    "title": "INTENTIONS",
+    "artist": "宇多田ヒカル"
+   },
+   {
+    "title": "おかえり",
+    "artist": "FURUI RIHO"
+   }
+  ],
+  "prob": 0.000169
+ },
+ "comment": "オンエア回数を数えて予想しました！1位はTAKE ME HOME (4 CHRISTMAS)で！",
+ "taikou": [
+  {
+   "order": [
+    {
+     "title": "TAKE ME HOME (4 CHRISTMAS)",
+     "artist": "OLIVIA RODRIGO"
+    },
+    {
+     "title": "THE END OF THE WORLD",
+     "artist": "SIENNA SPIRO"
+    },
+    {
+     "title": "CHRISTMAS CAME EARLY",
+     "artist": "LISA"
+    },
+    {
+     "title": "CRUSHED",
+     "artist": "FREYA SKYE"
+    },
+    {
+     "title": "おかえり",
+     "artist": "FURUI RIHO"
+    }
+   ],
+   "prob": 0.000177
+  },
+  {
+   "order": [
+    {
+     "title": "TAKE ME HOME (4 CHRISTMAS)",
+     "artist": "OLIVIA RODRIGO"
+    },
+    {
+     "title": "THE END OF THE WORLD",
+     "artist": "SIENNA SPIRO"
+    },
+    {
+     "title": "INTENTIONS",
+     "artist": "宇多田ヒカル"
+    },
+    {
+     "title": "CHRISTMAS CAME EARLY",
+     "artist": "LISA"
+    },
+    {
+     "title": "おかえり",
+     "artist": "FURUI RIHO"
+    }
+   ],
+   "prob": 0.00016
+  },
+  {
+   "order": [
+    {
+     "title": "TAKE ME HOME (4 CHRISTMAS)",
+     "artist": "OLIVIA RODRIGO"
+    },
+    {
+     "title": "THE END OF THE WORLD",
+     "artist": "SIENNA SPIRO"
+    },
+    {
+     "title": "CHRISTMAS CAME EARLY",
+     "artist": "LISA"
+    },
+    {
+     "title": "おかえり",
+     "artist": "FURUI RIHO"
+    },
+    {
+     "title": "INTENTIONS",
+     "artist": "宇多田ヒカル"
+    }
+   ],
+   "prob": 0.000158
+  }
+ ],
+ "songs": [
+  {
+   "title": "TAKE ME HOME (4 CHRISTMAS)",
+   "artist": "OLIVIA RODRIGO",
+   "score": 3.4439,
+   "p_rank": [
+    0.2522,
+    0.1649,
+    0.123,
+    0.0972,
+    0.0784
+   ],
+   "p_top5": 0.7156,
+   "plays": 30.0,
+   "last_week": 1,
+   "two_weeks": 1
+  },
+  {
+   "title": "THE END OF THE WORLD",
+   "artist": "SIENNA SPIRO",
+   "score": 3.2676,
+   "p_rank": [
+    0.1657,
+    0.1385,
+    0.117,
+    0.1012,
+    0.0867
+   ],
+   "p_top5": 0.6091,
+   "plays": 25.0,
+   "last_week": 5,
+   "two_weeks": null
+  },
+  {
+   "title": "CHRISTMAS CAME EARLY",
+   "artist": "LISA",
+   "score": 3.1448,
+   "p_rank": [
+    0.1203,
+    0.1159,
+    0.1072,
+    0.0974,
+    0.0889
+   ],
+   "p_top5": 0.5297,
+   "plays": 22.0,
+   "last_week": 7,
+   "two_weeks": null
+  },
+  {
+   "title": "INTENTIONS",
+   "artist": "宇多田ヒカル",
+   "score": 3.0054,
+   "p_rank": [
+    0.0818,
+    0.0902,
+    0.0915,
+    0.0887,
+    0.0862
+   ],
+   "p_top5": 0.4384,
+   "plays": 19.0,
+   "last_week": 3,
+   "two_weeks": 3
+  },
+  {
+   "title": "おかえり",
+   "artist": "FURUI RIHO",
+   "score": 3.0046,
+   "p_rank": [
+    0.0821,
+    0.0901,
+    0.0913,
+    0.0889,
+    0.0863
+   ],
+   "p_top5": 0.4387,
+   "plays": 19.0,
+   "last_week": 11,
+   "two_weeks": 16
+  },
+  {
+   "title": "CRUSHED",
+   "artist": "FREYA SKYE",
+   "score": 2.9535,
+   "p_rank": [
+    0.0708,
+    0.0808,
+    0.0848,
+    0.0851,
+    0.0837
+   ],
+   "p_top5": 0.4053,
+   "plays": 18.0,
+   "last_week": 9,
+   "two_weeks": null
+  },
+  {
+   "title": "踏跡",
+   "artist": "スーパー登山部",
+   "score": 2.843,
+   "p_rank": [
+    0.0503,
+    0.063,
+    0.0699,
+    0.074,
+    0.0772
+   ],
+   "p_top5": 0.3344,
+   "plays": 16.0,
+   "last_week": 2,
+   "two_weeks": 2
+  },
+  {
+   "title": "オレンジジュース",
+   "artist": "あいみょん",
+   "score": 2.7818,
+   "p_rank": [
+    0.042,
+    0.0546,
+    0.0623,
+    0.0681,
+    0.0719
+   ],
+   "p_top5": 0.299,
+   "plays": 15.0,
+   "last_week": 8,
+   "two_weeks": 4
+  },
+  {
+   "title": "告白",
+   "artist": "AYUMU IMAZU",
+   "score": 2.7167,
+   "p_rank": [
+    0.0335,
+    0.0464,
+    0.055,
+    0.0619,
+    0.067
+   ],
+   "p_top5": 0.2638,
+   "plays": 14.0,
+   "last_week": 14,
+   "two_weeks": null
+  },
+  {
+   "title": "GO EASY",
+   "artist": "DUA LIPA",
+   "score": 2.6487,
+   "p_rank": [
+    0.0267,
+    0.0391,
+    0.0476,
+    0.0552,
+    0.0608
+   ],
+   "p_top5": 0.2294,
+   "plays": 13.0,
+   "last_week": 4,
+   "two_weeks": 6
+  },
+  {
+   "title": "TEENAGE DEVOTION",
+   "artist": "HANA HOPE×ROL3ERT",
+   "score": 2.6485,
+   "p_rank": [
+    0.0268,
+    0.039,
+    0.0474,
+    0.055,
+    0.061
+   ],
+   "p_top5": 0.2292,
+   "plays": 13.0,
+   "last_week": 6,
+   "two_weeks": 15
+  },
+  {
+   "title": "BABYDOLL",
+   "artist": "JAMIE MILLER",
+   "score": 2.6478,
+   "p_rank": [
+    0.0265,
+    0.0387,
+    0.0475,
+    0.0552,
+    0.0606
+   ],
+   "p_top5": 0.2285,
+   "plays": 13.0,
+   "last_week": 13,
+   "two_weeks": 9
+  },
+  {
+   "title": "エバーグリーン",
+   "artist": "OFFICIAL髭男DISM",
+   "score": 2.4069,
+   "p_rank": [
+    0.0111,
+    0.0191,
+    0.0263,
+    0.0326,
+    0.0402
+   ],
+   "p_top5": 0.1293,
+   "plays": 10.0,
+   "last_week": 10,
+   "two_weeks": 12
+  },
+  {
+   "title": "DANCE ON CHRISTMAS",
+   "artist": "BE:FIRST",
+   "score": 2.3098,
+   "p_rank": [
+    0.0076,
+    0.0139,
+    0.0198,
+    0.026,
+    0.0327
+   ],
+   "p_top5": 0.1,
+   "plays": 9.0,
+   "last_week": 28,
+   "two_weeks": null
+  },
+  {
+   "title": "春が灯り",
+   "artist": "米津玄師",
+   "score": 2.0794,
+   "p_rank": [
+    0.0028,
+    0.0059,
+    0.0094,
+    0.0134,
+    0.0183
+   ],
+   "p_top5": 0.0498,
+   "plays": 7.0,
+   "last_week": null,
+   "two_weeks": null
+  }
+ ],
+ "warnings": [],
+ "official": true,
+ "year_chart": false,
+ "candidates_expected": true
+}
