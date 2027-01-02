@@ -1,0 +1,38 @@
+{
+ "ranking": {
+  "last_run": "2026-12-28T03:27+09:00",
+  "ok": true,
+  "message": "2026-12-27 のランキング",
+  "last_success": "2026-12-28T03:27+09:00"
+ },
+ "predict": {
+  "last_run": "2027-01-02T19:48+09:00",
+  "ok": true,
+  "message": "予想を更新",
+  "last_success": "2027-01-02T19:48+09:00"
+ },
+ "backtest": {
+  "last_run": "2027-01-01T17:52+09:00",
+  "ok": true,
+  "message": "集計期間 18日前(水)〜5日前(火) 14日間・モデル v0",
+  "last_success": "2027-01-01T17:52+09:00"
+ },
+ "evaluate": {
+  "last_run": "2026-12-28T03:27+09:00",
+  "ok": true,
+  "message": "答え合わせを更新",
+  "last_success": "2026-12-28T03:27+09:00"
+ },
+ "onair": {
+  "last_run": "2027-01-02T19:48+09:00",
+  "ok": true,
+  "message": "2027-01-01 まで取得",
+  "last_success": "2027-01-02T19:48+09:00"
+ },
+ "candidates": {
+  "last_run": "2027-01-02T19:48+09:00",
+  "ok": true,
+  "message": "番組サイトで15曲",
+  "last_success": "2027-01-02T19:48+09:00"
+ }
+}
